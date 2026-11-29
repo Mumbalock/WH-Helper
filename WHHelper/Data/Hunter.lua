@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.HUNTER = {
     token = "HUNTER",
     nom = "Chasseur",
-    majLe = "2026-11-28 05:54",
+    majLe = "2026-11-29 13:59",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "beast_mastery",
     ordreSpecs = {
@@ -250,12 +250,13 @@ ns.data.HUNTER = {
                 { id = 10784, nom = "Atal'ai Breastplate", icone = "inv_chest_chain_05", emplacement = "Torse", source = "Zone Drop (The Temple of Atal'Hakkar)", rang = "Option" },
                 { id = 18530, nom = "Ogre Forged Hauberk", icone = "inv_chest_chain_12", emplacement = "Torse", source = "Zone Drop (Dire Maul)", rang = "Option" },
                 { id = 280084, nom = "Furbolg Rib Protector", icone = "inv_chest_leather_06", emplacement = "Torse", source = "Sabella No-Eyes", rang = "Option" },
-                { id = 22011, nom = "Beastmaster's Bindings", icone = "inv_bracer_17", emplacement = "Poignets", source = "Quest", rang = "BiS" },
+                { id = 18296, nom = "Marksman Bands", icone = "inv_bracer_06", emplacement = "Poignets", source = "Zone Drop (Dire Maul)", rang = "BiS" },
+                { id = 13211, nom = "Slashclaw Bracers", icone = "inv_bracer_07", emplacement = "Poignets", source = "Halycon (Blackrock Spire)", rang = "Très bon" },
+                { id = 22011, nom = "Beastmaster's Bindings", icone = "inv_bracer_17", emplacement = "Poignets", source = "Quest", rang = "Très bon" },
                 { id = 18375, nom = "Bracers of the Eclipse", icone = "inv_bracer_07", emplacement = "Poignets", source = "Prince Tortheldrin (Dire Maul)", rang = "Très bon" },
                 { id = 270125, nom = "Satyrhide Armbands", icone = "inv_bracer_18", emplacement = "Poignets", source = "Quest (Dire Maul)", rang = "Très bon" },
                 { id = 16710, nom = "Shadowcraft Bracers", icone = "inv_bracer_07", emplacement = "Poignets", source = "Drop", rang = "Bon" },
                 { id = 16681, nom = "Beaststalker's Bindings", icone = "inv_bracer_17", emplacement = "Poignets", source = "Drop", rang = "Bon" },
-                { id = 15679, nom = "Triumphant Bracers", icone = "inv_bracer_03", emplacement = "Poignets", source = "Zone Drop (Dire Maul)", rang = "Bon" },
                 { id = 15063, nom = "Devilsaur Gauntlets", icone = "inv_gauntlets_26", emplacement = "Mains", source = "{s:19084:Devilsaur Gauntlets} (): {i:8170:Rugged Leather} x30, {i:15417:Devilsaur Leather} x8, {i:14341:Rune Thread}", rang = "BiS" },
                 { id = 18349, nom = "Gauntlets of Accuracy", icone = "inv_gauntlets_12", emplacement = "Mains", source = "Illyanna Ravenoak (Dire Maul)", rang = "Bon" },
                 { id = 13963, nom = "Voone's Vice Grips", icone = "inv_gauntlets_15", emplacement = "Mains", source = "Quest (Blackrock Spire)", rang = "Bon" },
@@ -318,7 +319,7 @@ ns.data.HUNTER = {
                 { id = 13023, nom = "Eaglehorn Long Bow", icone = "inv_weapon_bow_11", emplacement = "Baguette", source = "Drop", rang = "BiS (Pure single target)" },
                 { id = 15296, nom = "Hawkeye Bow", icone = "inv_weapon_bow_12", emplacement = "Baguette", source = "Drop", rang = "Great (Pure single target)" },
                 { id = 2099, nom = "Dwarven Hand Cannon", icone = "inv_weapon_rifle_09", emplacement = "Baguette", source = "Drop", rang = "Bon" },
-                { id = 12653, nom = "Riphook", icone = "inv_weapon_bow_08", emplacement = "Baguette", source = "Shadow Hunter Vosh'gajin (Blackrock Spire)", rang = "Option" },
+                { id = 12653, nom = "Riphook", icone = "inv_weapon_bow_08", emplacement = "Baguette", source = "Shadow Hunter Vosh'gajin (Blackrock Spire)", rang = "Option (Pure single target)" },
                 { id = 18680, nom = "Ancient Bone Bow", icone = "inv_weapon_bow_08", emplacement = "Baguette", source = "Zone Drop (Scholomance)", rang = "Option" },
             },
             stats = {

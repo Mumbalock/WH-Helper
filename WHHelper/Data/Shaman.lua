@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.SHAMAN = {
     token = "SHAMAN",
     nom = "Chaman",
-    majLe = "2026-11-28 05:55",
+    majLe = "2026-11-29 14:00",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "elemental",
     ordreSpecs = {
@@ -448,7 +448,7 @@ ns.data.SHAMAN = {
                 { id = 22335, nom = "Lord Valthalak's Staff of Command", icone = "inv_staff_07", emplacement = "2H Weapons", source = "Lord Valthalak\nBlackrock Spire", rang = "Très bon" },
                 { id = 280082, nom = "Staff of Sorrow", icone = "inv_staff_29", emplacement = "2H Weapons", source = "Mopes\nBlackmaw Hold", rang = "Très bon" },
                 { id = 280023, nom = "Nanaya's Control Spire", icone = "inv_jewelry_talisman_17", emplacement = "2H Weapons", source = "Nanaya\nThe Shaper's Terrace", rang = "Bon" },
-                { id = 873, nom = "Staff of Jordan", icone = "inv_staff_13", emplacement = "2H Weapons", source = "World Drop", rang = "Bon" },
+                { id = 20556, nom = "Wildstaff", icone = "inv_staff_goldfeathered_01", emplacement = "2H Weapons", source = "Da Voodoo", rang = "Bon" },
                 { id = 19315, nom = "Therazane's Touch", icone = "inv_misc_branch_01", emplacement = "Offhands", source = "Alterac Valley Vendors\nExalted", rang = "BiS" },
                 { id = 278158, nom = "Premier Grand Marshal's Tome of Power", icone = "inv_misc_book_12", emplacement = "Offhands", source = "PVP Vendors", rang = "Très bon" },
                 { id = 272685, nom = "Premier High Warlord's Tome of Destruction", icone = "inv_misc_book_15", emplacement = "Offhands", source = "PVP Vendors", rang = "Très bon" },
