@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.HUNTER = {
     token = "HUNTER",
     nom = "Chasseur",
-    majLe = "2026-11-29 13:59",
+    majLe = "2026-11-30 15:56",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "beast_mastery",
     ordreSpecs = {
@@ -825,9 +825,8 @@ ns.data.HUNTER = {
                 { id = 18500, nom = "Tarnished Elven Ring", icone = "inv_jewelry_ring_13", emplacement = "Anneaux", source = "Zone Drop (Dire Maul)", rang = "Très bon" },
                 { id = 18314, nom = "Ring of Demonic Guile", icone = "inv_jewelry_ring_31", emplacement = "Anneaux", source = "Alzzin the Wildshaper (Dire Maul)", rang = "Bon" },
                 { id = 22321, nom = "Heart of Wyrmthalak", icone = "inv_misc_gem_bloodstone_01", emplacement = "Bijoux", source = "Overlord Wyrmthalak (Blackrock Spire)", rang = "BiS" },
-                { id = 19289, nom = "Darkmoon Card: Maelstrom", icone = "inv_misc_ticket_tarot_maelstrom_01", emplacement = "Bijoux", source = "Darkmoon Elementals Deck", rang = "BiS" },
-                { id = 260205, nom = "Highborne Research Tablet", icone = "inv_misc_stonetablet_10", emplacement = "Bijoux", source = "Your Final Reward (Azshara)", rang = "Très bon" },
-                { id = 13965, nom = "Blackhand's Breadth", icone = "inv_misc_armorkit_09", emplacement = "Bijoux", source = "Quest (Blackrock Spire)", rang = "Bon" },
+                { id = 260205, nom = "Highborne Research Tablet", icone = "inv_misc_stonetablet_10", emplacement = "Bijoux", source = "Your Final Reward (Azshara)", rang = "BiS (Alliance)" },
+                { id = 13965, nom = "Blackhand's Breadth", icone = "inv_misc_armorkit_09", emplacement = "Bijoux", source = "Quest (Blackrock Spire)", rang = "BiS (Horde)" },
                 { id = 272437, nom = "Adaptive Combat Assistant", icone = "inv_engineering_90_lightningbox", emplacement = "Bijoux", source = "Pix Xizzix (Stranglethorn Vale):", rang = "Option" },
                 { id = 19120, nom = "Rune of the Guard Captain", icone = "inv_misc_rune_07", emplacement = "Bijoux", source = "Job Opening: Guard Captain of Revantusk Village (The Hinterlands)\nPrimal Torntusk (The Hinterlands):", rang = "Option" },
                 { id = 11815, nom = "Hand of Justice", icone = "inv_jewelry_talisman_01", emplacement = "Bijoux", source = "Emperor Dagran Thaurissan (Blackrock Depths)", rang = "Option" },

@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.WARRIOR = {
     token = "WARRIOR",
     nom = "Guerrier",
-    majLe = "2026-11-29 13:58",
+    majLe = "2026-11-30 15:55",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arms",
     ordreSpecs = {
@@ -1106,8 +1106,8 @@ ns.data.WARRIOR = {
                 { id = 11810, nom = "Force of Will", icone = "inv_jewelry_amulet_01", emplacement = "Bijoux", source = "General Angerforge", rang = "Option" },
                 { id = 20071, nom = "Talisman of Arathor", icone = "inv_jewelry_talisman_05", emplacement = "Bijoux", source = "Friendly with The League of Arathor", rang = "Option" },
                 { id = 11684, nom = "Ironfoe", icone = "spell_frost_frostbrand", emplacement = "1H Weapons", source = "Emperor Dagran Thaurissan", rang = "BiS" },
-                { id = 22384, nom = "Persuader", icone = "inv_hammer_08", emplacement = "1H Weapons", source = "", rang = "Très bon" },
                 { id = 13952, nom = "Iceblade Hacker", icone = "inv_axe_03", emplacement = "1H Weapons", source = "Ras Frostwhisper", rang = "Très bon" },
+                { id = 22384, nom = "Persuader", icone = "inv_hammer_08", emplacement = "1H Weapons", source = "", rang = "Très bon" },
                 { id = 12590, nom = "Felstriker", icone = "inv_weapon_shortblade_25", emplacement = "1H Weapons", source = "Warchief Rend Blackhand", rang = "Très bon" },
                 { id = 15806, nom = "Mirah's Song", icone = "inv_sword_34", emplacement = "1H Weapons", source = "Kirtonos the Herald", rang = "Très bon" },
                 { id = 280022, nom = "Scaleguard Scimitar", icone = "inv_sword_33", emplacement = "1H Weapons", source = "Direhorn Matriarch", rang = "Très bon" },
