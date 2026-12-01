@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.HUNTER = {
     token = "HUNTER",
     nom = "Chasseur",
-    majLe = "2026-11-30 15:56",
+    majLe = "2026-12-01 23:17",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "beast_mastery",
     ordreSpecs = {
@@ -545,10 +545,11 @@ ns.data.HUNTER = {
                 { id = 18725, nom = "Peacemaker", icone = "inv_spear_07", emplacement = "2H Weapons", source = "Magistrate Barthilas (Stratholme)", rang = "Option" },
                 { id = 20556, nom = "Wildstaff", icone = "inv_staff_goldfeathered_01", emplacement = "2H Weapons", source = "Da Voodoo", rang = "Option" },
                 { id = 22314, nom = "Huntsman's Harpoon", icone = "inv_spear_06", emplacement = "2H Weapons", source = "Isalien (Dire Maul)", rang = "Option" },
-                { id = 19107, nom = "Bloodseeker", icone = "inv_weapon_crossbow_07", emplacement = "Baguette", source = "Quest (Alterac Valley)", rang = "BiS (when AoE involved)" },
+                { id = 280020, nom = "Deep Jungle Rifle", icone = "inv_weapon_rifle_04", emplacement = "Baguette", source = "Thunderhoof (The Shaper's Terrace)", rang = "BiS (when AoE involved)" },
                 { id = 13023, nom = "Eaglehorn Long Bow", icone = "inv_weapon_bow_11", emplacement = "Baguette", source = "Drop", rang = "BiS (Pure single target)" },
+                { id = 19107, nom = "Bloodseeker", icone = "inv_weapon_crossbow_07", emplacement = "Baguette", source = "Quest (Alterac Valley)", rang = "Great (when AoE involved)" },
                 { id = 2099, nom = "Dwarven Hand Cannon", icone = "inv_weapon_rifle_09", emplacement = "Baguette", source = "Drop", rang = "Très bon" },
-                { id = 15296, nom = "Hawkeye Bow", icone = "inv_weapon_bow_12", emplacement = "Baguette", source = "Drop", rang = "Bon" },
+                { id = 15296, nom = "Hawkeye Bow", icone = "inv_weapon_bow_12", emplacement = "Baguette", source = "Drop", rang = "Good (Pure single target)" },
                 { id = 18680, nom = "Ancient Bone Bow", icone = "inv_weapon_bow_08", emplacement = "Baguette", source = "Zone Drop (Scholomance)", rang = "Option" },
             },
             stats = {
@@ -857,9 +858,9 @@ ns.data.HUNTER = {
                 "% Critical Strike Chance",
                 "% Haste",
                 "Agility",
+                "Intellect",
                 "Strength",
                 "Attack Power",
-                "Intellect",
                 "Spirit",
                 "Stamina",
             },

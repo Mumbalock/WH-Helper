@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.PRIEST = {
     token = "PRIEST",
     nom = "Prêtre",
-    majLe = "2026-11-30 15:57",
+    majLe = "2026-12-01 23:17",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "discipline",
     ordreSpecs = {
@@ -337,9 +337,8 @@ ns.data.PRIEST = {
                 { id = 276404, nom = "Masterwork Crimson Hammer", icone = "inv_hammer_02", emplacement = "1H Weapons", source = "Crimson Hammersmith (Stratholme - Live)", rang = "Bon" },
                 { id = 22315, nom = "Hammer of Revitalization", icone = "inv_hammer_02", emplacement = "1H Weapons", source = "Isalien (Dire Maul)", rang = "Option" },
                 { id = 812, nom = "Glowing Brightwood Staff", icone = "inv_staff_29", emplacement = "2H Weapons", source = "World Drop", rang = "BiS" },
-                { id = 18717, nom = "Hammer of the Grand Crusader", icone = "inv_hammer_06", emplacement = "2H Weapons", source = "Balnazzar (Stratholme Live)", rang = "Très bon" },
                 { id = 22394, nom = "Staff of Metanoia", icone = "inv_staff_29", emplacement = "2H Weapons", source = "Jandice Barov (Scholomance)", rang = "Bon" },
-                { id = 22406, nom = "Redemption", icone = "inv_staff_23", emplacement = "2H Weapons", source = "Cannon Master Willey (Stratholme Live)", rang = "Option" },
+                { id = 22406, nom = "Redemption", icone = "inv_staff_23", emplacement = "2H Weapons", source = "Cannon Master Willey (Stratholme Live)", rang = "Bon" },
                 { id = 15805, nom = "Penelope's Rose", icone = "inv_misc_flower_04", emplacement = "Offhands", source = "Kirtonos the Herald", rang = "BiS" },
                 { id = 19312, nom = "Lei of the Lifegiver", icone = "inv_misc_flower_04", emplacement = "Offhands", source = "Alterac Valley Reputation", rang = "Très bon" },
                 { id = 11928, nom = "Thaurissan's Royal Scepter", icone = "inv_mace_13", emplacement = "Offhands", source = "Emperor Dagran Thaurissan (Blackrock Depths)", rang = "Bon" },
@@ -836,6 +835,8 @@ ns.data.PRIEST = {
                 { id = 20047, nom = "Highlander's Cloth Girdle", icone = "inv_belt_17", emplacement = "Taille", source = "The League of Arathor - Honored\nThe Defilers - Honored", rang = "Très bon" },
                 { id = 20163, nom = "Defiler's Cloth Girdle", icone = "inv_belt_17", emplacement = "Taille", source = "The League of Arathor - Honored\nThe Defilers - Honored", rang = "Très bon" },
                 { id = 11662, nom = "Ban'thok Sash", icone = "inv_belt_29", emplacement = "Taille", source = "Ok'thor the Breaker\n(Blackrock Depths)", rang = "Bon" },
+                { id = 272393, nom = "Magician's Cord", icone = "inv_belt_43a", emplacement = "Taille", source = "Pix Xizzix\n(Undermine Trader)", rang = "Option" },
+                { id = 254087, nom = "Black Waistcord", icone = "inv_belt_04", emplacement = "Taille", source = "{s:1257469:Black Waistcord}\n(Tailoring)", rang = "Option" },
                 { id = 10252, nom = "Master's Leggings", icone = "inv_pants_09", emplacement = "Jambes", source = "World Drop\n(Bind on Equip)", rang = "BiS" },
                 { id = 22342, nom = "Leggings of Torment", icone = "inv_pants_09", emplacement = "Jambes", source = "Lord Valthalak\n(Upper Blackrock Spire)", rang = "Très bon" },
                 { id = 13170, nom = "Skyshroud Leggings", icone = "inv_pants_13", emplacement = "Jambes", source = "Highlord Omokk\n(Lower Blackrock Spire)", rang = "Bon" },
