@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.ROGUE = {
     token = "ROGUE",
     nom = "Voleur",
-    majLe = "2026-12-01 23:17",
+    majLe = "2026-12-03 04:29",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "assassination",
     ordreSpecs = {
@@ -260,6 +260,7 @@ ns.data.ROGUE = {
                 { id = 252484, nom = "Timbermaw Tunic", icone = "inv_chest_fur", emplacement = "Torse", source = "", rang = "Très bon" },
                 { id = 226825, nom = "Darkmantle Tunic", icone = "inv_chest_leather_07", emplacement = "Torse", source = "Saving the Best for Last (Ironforge)\nVendor:", rang = "Très bon" },
                 { id = 16721, nom = "Shadowcraft Tunic", icone = "inv_chest_leather_07", emplacement = "Torse", source = "General Drakkisath (Blackrock Spire)", rang = "Bon" },
+                { id = 15056, nom = "Stormshroud Armor", icone = "inv_chest_leather_08", emplacement = "Torse", source = "", rang = "Bon" },
                 { id = 18375, nom = "Bracers of the Eclipse", icone = "inv_bracer_07", emplacement = "Poignets", source = "Prince Tortheldrin (Dire Maul)", rang = "BiS" },
                 { id = 226830, nom = "Darkmantle Bracers", icone = "inv_bracer_07", emplacement = "Poignets", source = "An Earnest Proposition (Ironforge)\nVendor:", rang = "BiS" },
                 { id = 13120, nom = "Deepfury Bracers", icone = "inv_bracer_07", emplacement = "Poignets", source = "World BoE", rang = "Très bon" },
@@ -276,7 +277,6 @@ ns.data.ROGUE = {
                 { id = 15062, nom = "Devilsaur Leggings", icone = "inv_pants_wolf", emplacement = "Jambes", source = "", rang = "BiS" },
                 { id = 226827, nom = "Darkmantle Pants", icone = "inv_pants_02", emplacement = "Jambes", source = "Anthion's Parting Words (Ironforge) / Anthion's Parting Words (Orgrimmar)", rang = "Très bon" },
                 { id = 16709, nom = "Shadowcraft Pants", icone = "inv_pants_02", emplacement = "Jambes", source = "Baron Rivendare (Stratholme)", rang = "Bon" },
-                { id = 15057, nom = "Stormshroud Pants", icone = "inv_pants_09", emplacement = "Jambes", source = "", rang = "Bon" },
                 { id = 226831, nom = "Darkmantle Footpads", icone = "inv_boots_08", emplacement = "Pieds", source = "Anthion's Parting Words (Ironforge) / Anthion's Parting Words (Orgrimmar)\nVendor:", rang = "BiS" },
                 { id = 12553, nom = "Swiftwalker Boots", icone = "inv_boots_02", emplacement = "Pieds", source = "Princess Moira Bronzebeard (Blackrock Depths)", rang = "Très bon" },
                 { id = 16711, nom = "Shadowcraft Boots", icone = "inv_boots_08", emplacement = "Pieds", source = "Rattlegore (Scholomance)", rang = "Très bon" },
