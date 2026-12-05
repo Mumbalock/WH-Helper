@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.ROGUE = {
     token = "ROGUE",
     nom = "Voleur",
-    majLe = "2026-12-04 06:00",
+    majLe = "2026-12-05 13:58",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "assassination",
     ordreSpecs = {
@@ -687,15 +687,16 @@ ns.data.ROGUE = {
                     final = {
                         { sort = 14138, nom = "Malice", arbre = "Assassinat", rangMax = 5, points = 5 },
                         { sort = 14156, nom = "Ruthlessness", arbre = "Assassinat", rangMax = 3, points = 3 },
-                        { sort = 14165, nom = "Improved Slice and Dice", arbre = "Assassinat", rangMax = 3, points = 3 },
+                        { sort = 14168, nom = "Improved Expose Armor", arbre = "Assassinat", rangMax = 2, points = 2 },
                         { sort = 1329256, nom = "Blood Splatter", arbre = "Assassinat", rangMax = 1, points = 1 },
+                        { sort = 14128, nom = "Lethality", arbre = "Assassinat", rangMax = 2, points = 1 },
                         { sort = 14162, nom = "Coup de Grace", arbre = "Combat", rangMax = 3, points = 3 },
                         { sort = 13732, nom = "Efficient Strikes", arbre = "Combat", rangMax = 2, points = 2 },
                         { sort = 13705, nom = "Precision", arbre = "Combat", rangMax = 3, points = 3 },
+                        { sort = 13958, nom = "Master of Deception", arbre = "Finesse", rangMax = 3, points = 3 },
                         { sort = 14057, nom = "Opportunity", arbre = "Finesse", rangMax = 5, points = 5 },
                         { sort = 14082, nom = "Dirty Deeds", arbre = "Finesse", rangMax = 2, points = 2 },
                         { sort = 13975, nom = "Camouflage", arbre = "Finesse", rangMax = 3, points = 3 },
-                        { sort = 14079, nom = "Improved Ambush", arbre = "Finesse", rangMax = 3, points = 3 },
                         { sort = 13976, nom = "Initiative", arbre = "Finesse", rangMax = 3, points = 3 },
                         { sort = 14183, nom = "Premeditation", arbre = "Finesse", rangMax = 1, points = 1 },
                         { sort = 14171, nom = "Serrated Blades", arbre = "Finesse", rangMax = 3, points = 3 },
@@ -707,7 +708,7 @@ ns.data.ROGUE = {
                         { sort = 1316709, nom = "Death Mark", arbre = "Finesse", rangMax = 1, points = 1 },
                     },
                     etapes = {},
-                    lien = "https://www.wowhead.com/forever/talent-calc/rogue/vkndmh00530301-320003-005233031321001151_t0",
+                    lien = "https://www.wowhead.com/forever/talent-calc/rogue/vgakgd005320011-320003-035230031321001151_t0",
                     nom = "Raid – Deep Sub",
                 },
                 {

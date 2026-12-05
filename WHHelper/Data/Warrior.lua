@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.WARRIOR = {
     token = "WARRIOR",
     nom = "Guerrier",
-    majLe = "2026-12-04 05:59",
+    majLe = "2026-12-05 13:57",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arms",
     ordreSpecs = {
@@ -339,6 +339,7 @@ ns.data.WARRIOR = {
                 { id = 19325, nom = "Don Julio's Band", icone = "inv_jewelry_ring_35", emplacement = "Anneaux", source = "Exalted with Stormpike Guard - Frostwolf Clan", rang = "BiS" },
                 { id = 272408, nom = "Cutthroat's Signet", icone = "inv_jewelry_ring_01", emplacement = "Anneaux", source = "75", rang = "BiS" },
                 { id = 12548, nom = "Magni's Will", icone = "inv_jewelry_ring_05", emplacement = "Anneaux", source = "The Princess's Surprise", rang = "Très bon" },
+                { id = 17713, nom = "Blackstone Ring", icone = "inv_jewelry_ring_17", emplacement = "Anneaux", source = "Princess Theradras", rang = "Très bon" },
                 { id = 13098, nom = "Painweaver Band", icone = "inv_jewelry_ring_18", emplacement = "Anneaux", source = "General Drakkisath", rang = "Très bon" },
                 { id = 2246, nom = "Myrmidon's Signet", icone = "inv_jewelry_ring_05", emplacement = "Anneaux", source = "World Drop", rang = "Bon" },
                 { id = 22255, nom = "Magma Forged Band", icone = "inv_jewelry_ring_04", emplacement = "Anneaux", source = "Secret Safe", rang = "Option" },
