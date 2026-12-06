@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.WARRIOR = {
     token = "WARRIOR",
     nom = "Guerrier",
-    majLe = "2026-12-05 13:57",
+    majLe = "2026-12-06 13:54",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arms",
     ordreSpecs = {
@@ -652,8 +652,7 @@ ns.data.WARRIOR = {
                 { id = 226861, nom = "Gauntlets of Heroism", icone = "inv_gauntlets_26", emplacement = "Mains", source = "0.5 Questline", rang = "Bon" },
                 { id = 19049, nom = "Timbermaw Brawlers", icone = "inv_gauntlets_26", emplacement = "Mains", source = "{s:23704:Timbermaw Brawlers}", rang = "Option" },
                 { id = 272403, nom = "Valiant's Waistguard", icone = "inv_belt_33", emplacement = "Taille", source = "Pix Xizzix", rang = "BiS" },
-                { id = 16482, nom = "Marshal's Plate Girdle", icone = "inv_belt_27", emplacement = "Taille", source = "Rank 9 PvP", rang = "BiS" },
-                { id = 16547, nom = "General's Plate Girdle", icone = "inv_belt_09", emplacement = "Taille", source = "Rank 9 PvP", rang = "BiS" },
+                { id = 272791, nom = "Premier Knight-Captain's Plate Girdle", icone = "inv_belt_27", emplacement = "Taille", source = "Rank 9 PvP", rang = "Bon" },
                 { id = 13959, nom = "Omokk's Girth Restrainer", icone = "inv_belt_13", emplacement = "Taille", source = "Warlord's Command or Maxwell's Mission", rang = "Bon" },
                 { id = 15062, nom = "Devilsaur Leggings", icone = "inv_pants_wolf", emplacement = "Jambes", source = "{s:19097:Devilsaur Leggings}", rang = "BiS" },
                 { id = 22651, nom = "Outrider's Plate Legguards", icone = "inv_pants_plate_20", emplacement = "Jambes", source = "Warsong Gulch Exalted", rang = "BiS" },
@@ -705,6 +704,7 @@ ns.data.WARRIOR = {
             stats = {
                 "Weapon Skill until 305",
                 "Hit Chance until 9%",
+                "Expertise",
                 "Critical Strike Chance",
                 "Strength",
                 "Agility",

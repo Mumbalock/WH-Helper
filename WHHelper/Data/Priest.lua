@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.PRIEST = {
     token = "PRIEST",
     nom = "Prêtre",
-    majLe = "2026-12-05 13:58",
+    majLe = "2026-12-06 13:56",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "discipline",
     ordreSpecs = {
@@ -313,8 +313,8 @@ ns.data.PRIEST = {
                 { id = 18327, nom = "Whipvine Cord", icone = "inv_belt_17", emplacement = "Taille", source = "Alzzin the Wildshaper (Dire Maul)", rang = "Bon" },
                 { id = 254077, nom = "Earthenweave Cord", icone = "inv_belt_39c", emplacement = "Taille", source = "{i:254078:Pattern: Earthenweave Cord}", rang = "Option" },
                 { id = 226946, nom = "Virtuous Skirt", icone = "inv_pants_08", emplacement = "Jambes", source = "T0.5 Questline", rang = "BiS" },
+                { id = 11841, nom = "Senior Designer's Pantaloons", icone = "inv_pants_09", emplacement = "Jambes", source = "Fineous Darkvire (Blackrock Depths)", rang = "Très bon" },
                 { id = 18386, nom = "Padre's Trousers", icone = "inv_pants_06", emplacement = "Jambes", source = "Illyanna Ravenoak (Dire Maul)", rang = "Très bon" },
-                { id = 11841, nom = "Senior Designer's Pantaloons", icone = "inv_pants_09", emplacement = "Jambes", source = "Fineous Darkvire (Blackrock Depths)", rang = "Bon" },
                 { id = 14137, nom = "Mooncloth Leggings", icone = "inv_pants_13", emplacement = "Jambes", source = "{i:14497:Pattern: Mooncloth Leggings}", rang = "Option" },
                 { id = 226952, nom = "Virtuous Sandals", icone = "inv_boots_05", emplacement = "Pieds", source = "T0.5 Questline", rang = "BiS" },
                 { id = 13282, nom = "Ogreseer Tower Boots", icone = "inv_boots_05", emplacement = "Pieds", source = "Spirestone Lord Magus (Lower Blackrock Spire, Rare)", rang = "Très bon" },
@@ -806,7 +806,7 @@ ns.data.PRIEST = {
                 { id = 18727, nom = "Crimson Felt Hat", icone = "inv_helmet_51", emplacement = "Tête", source = "Magistrate Barthilas\n(Stratholme)", rang = "Option" },
                 { id = 276877, nom = "Brewmancer Nightcap", icone = "inv_helmet_50", emplacement = "Tête", source = "Plugger Spazzring\n(Blackrock Depths)", rang = "Option" },
                 { id = 226955, nom = "Virtuous Epaulets", icone = "inv_shoulder_02", emplacement = "Épaules", source = "Tier 0.5 Quest", rang = "BiS" },
-                { id = 19050, nom = "Mantle of the Timbermaw", icone = "inv_shoulder_19", emplacement = "Épaules", source = "{s:23663:Mantle of the Timbermaw}(Tailoring)", rang = "Très bon" },
+                { id = 19050, nom = "Mantle of the Timbermaw", icone = "inv_shoulder_19", emplacement = "Épaules", source = "{s:23663:Mantle of the Timbermaw}\n(Tailoring)", rang = "Très bon" },
                 { id = 10253, nom = "Master's Mantle", icone = "inv_shoulder_09", emplacement = "Épaules", source = "World Drop\n(Bind on Equip)", rang = "Bon" },
                 { id = 14112, nom = "Felcloth Shoulders", icone = "inv_shoulder_23", emplacement = "Épaules", source = "{s:18453:Felcloth Shoulders}\n(Tailoring)", rang = "Option" },
                 { id = 18720, nom = "Shroud of the Nathrezim", icone = "inv_shoulder_23", emplacement = "Épaules", source = "Grand Crusader Dathrohan\nBalnazzar\n(Stratholme)", rang = "Option" },
