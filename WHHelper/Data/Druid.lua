@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.DRUID = {
     token = "DRUID",
     nom = "Druide",
-    majLe = "2026-12-06 13:57",
+    majLe = "2026-12-07 15:45",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "balance",
     ordreSpecs = {
@@ -1094,15 +1094,15 @@ ns.data.DRUID = {
             objets = {
                 { id = 9449, nom = "Manual Crowd Pummeler", icone = "inv_mace_14", emplacement = "Armes", source = "Crowd Pummeler 9-60", rang = "BISAgain" },
                 { id = 18531, nom = "Unyielding Maul", icone = "inv_hammer_22", emplacement = "Armes", source = "Gordok Tribute", rang = "BISDefensive" },
-                { id = 11809, nom = "Flame Wrath", icone = "inv_spear_01", emplacement = "Armes", source = "Ambassador Flamelash", rang = "BISAoE" },
                 { id = 280059, nom = "Tuskblade Halberd", icone = "inv_spear_08", emplacement = "Armes", source = "Bonesnout the Unbroken", rang = "BISOffensive" },
+                { id = 11809, nom = "Flame Wrath", icone = "inv_spear_01", emplacement = "Armes", source = "Ambassador Flamelash", rang = "BISAoE" },
                 { id = 19323, nom = "The Unstoppable Force", icone = "inv_hammer_13", emplacement = "Armes", source = "Frostwolf ClanStormpike Guard", rang = "GreatOffensive" },
                 { id = 226801, nom = "Feralheart Faceguard", icone = "inv_helmet_27", emplacement = "Tête", source = "T0.5 Questline", rang = "BiS" },
                 { id = 252485, nom = "Warbear Helm", icone = "inv_helmet_31", emplacement = "Tête", source = "{s:1255013:Warbear Helm}", rang = "Très bon" },
                 { id = 13404, nom = "Mask of the Unforgiven", icone = "inv_misc_bandana_01", emplacement = "Tête", source = "The Unforgiven", rang = "GreatHit" },
                 { id = 226798, nom = "Feralheart Pauldrons", icone = "inv_shoulder_01", emplacement = "Épaules", source = "T0.5 Questline", rang = "BiS" },
                 { id = 10783, nom = "Atal'ai Spaulders", icone = "inv_shoulder_18", emplacement = "Épaules", source = "The Temple of Atal'Hakkar Balcony Bosses", rang = "Très bon" },
-                { id = 12927, nom = "Truestrike Shoulders", icone = "inv_shoulder_10", emplacement = "Épaules", source = "Pyroguard Emberseer", rang = "Good]Hit" },
+                { id = 12927, nom = "Truestrike Shoulders", icone = "inv_shoulder_10", emplacement = "Épaules", source = "Pyroguard Emberseer", rang = "GoodHit" },
                 { id = 272415, nom = "Stalwart Cloak", icone = "inv_misc_cape_16", emplacement = "Dos", source = "75", rang = "BiSHit, Defensive" },
                 { id = 272414, nom = "Howler's Furs", icone = "inv_misc_cape_10", emplacement = "Dos", source = "75", rang = "BiSHit, Offensive" },
                 { id = 18413, nom = "Cloak of Warding", icone = "inv_misc_cape_06", emplacement = "Dos", source = "{s:22870:Cloak of Warding}", rang = "Option" },
@@ -1161,11 +1161,12 @@ ns.data.DRUID = {
             },
             stats = {
                 "Stamina",
-                "Defense until 440",
+                "Defense (<440 Skill, {s:16929:Thick Hide})",
                 "Armor",
+                "Defense (>440, {s:16929:Thick Hide})",
                 "Agility",
                 "Avoidance",
-                "Defense after 440",
+                "Defense (Otherwise)",
             },
         },
         restoration = {

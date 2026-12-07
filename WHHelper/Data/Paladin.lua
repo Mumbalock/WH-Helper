@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.PALADIN = {
     token = "PALADIN",
     nom = "Paladin",
-    majLe = "2026-12-06 13:55",
+    majLe = "2026-12-07 15:43",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "holy",
     ordreSpecs = {
@@ -345,7 +345,7 @@ ns.data.PALADIN = {
                 "Healing Power",
                 "Intellect",
                 "Critical Strike",
-                "Spirit",
+                "Spirit = Mp5",
             },
         },
         protection = {

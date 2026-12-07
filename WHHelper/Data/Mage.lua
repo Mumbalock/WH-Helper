@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.MAGE = {
     token = "MAGE",
     nom = "Mage",
-    majLe = "2026-12-06 13:56",
+    majLe = "2026-12-07 15:44",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arcane",
     ordreSpecs = {
@@ -1145,6 +1145,7 @@ ns.data.MAGE = {
                 { id = 18497, nom = "Sublime Wristguards", icone = "inv_bracer_13", emplacement = "Poignets", source = "Guard Slip'kik & Guard Mol'dar - Dire Maul", rang = "Bon" },
                 { id = 11962, nom = "Manacle Cuffs", icone = "inv_bracer_13", emplacement = "Poignets", source = "The Love Potion - Blackrock Depths", rang = "Option" },
                 { id = 254123, nom = "Runecloth Cuffs", icone = "inv_bracer_13", emplacement = "Poignets", source = "Tailoring BoE", rang = "Option" },
+                { id = 16683, nom = "Magister's Bindings", icone = "inv_jewelry_ring_23", emplacement = "Poignets", source = "BoE in Blackrock Spire", rang = "Option" },
                 { id = 226930, nom = "Sorcerer's Gauntlets", icone = "inv_gauntlets_17", emplacement = "Mains", source = "Just Compensation & Just Compensation - T0.5 Quest Chain", rang = "BiS" },
                 { id = 14146, nom = "Gloves of Spell Mastery", icone = "inv_gauntlets_06", emplacement = "Mains", source = "Tailoring BoE - {i:14511:Pattern: Gloves of Spell Mastery}", rang = "Très bon" },
                 { id = 13253, nom = "Hands of Power", icone = "inv_gauntlets_14", emplacement = "Mains", source = "Quartermaster Zigris - Blackrock Spire", rang = "Bon" },
