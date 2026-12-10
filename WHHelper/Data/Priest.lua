@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.PRIEST = {
     token = "PRIEST",
     nom = "Prêtre",
-    majLe = "2026-12-09 18:41",
+    majLe = "2026-12-10 20:17",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "discipline",
     ordreSpecs = {
@@ -610,8 +610,8 @@ ns.data.PRIEST = {
             stats = {
                 "Healing Power",
                 "Intellect",
-                "Mana per 5 seconds",
                 "Spirit",
+                "Mana per 5 seconds",
                 "Spell Critical Strike Chance",
                 "Stamina",
             },

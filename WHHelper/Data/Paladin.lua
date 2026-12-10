@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.PALADIN = {
     token = "PALADIN",
     nom = "Paladin",
-    majLe = "2026-12-09 18:40",
+    majLe = "2026-12-10 20:16",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "holy",
     ordreSpecs = {
@@ -336,8 +336,6 @@ ns.data.PALADIN = {
                 { id = 18472, nom = "Royal Seal of Eldre'Thalas", icone = "inv_jewelry_talisman_10", emplacement = "Bijoux", source = "The Light and How To Swing It (Dire Maul)", rang = "BiS" },
                 { id = 11819, nom = "Second Wind", icone = "inv_jewelry_talisman_06", emplacement = "Bijoux", source = "Golem Lord Argelmach (Blackrock Depths)", rang = "Très bon" },
                 { id = 11832, nom = "Burst of Knowledge", icone = "inv_jewelry_amulet_07", emplacement = "Bijoux", source = "Ambassador Flamelash (Blackrock Depths)", rang = "Très bon" },
-                { id = 249473, nom = "Dormant Heart of the Mountain", icone = "inv_misc_gem_diamond_01", emplacement = "Bijoux", source = "{s:1249114:Dormant Heart of the Mountain} ()", rang = "Bon" },
-                { id = 12930, nom = "Briarwood Reed", icone = "inv_misc_root_02", emplacement = "Bijoux", source = "Jed Runewatcher (Blackrock Spire)", rang = "Option" },
                 { id = 18717, nom = "Hammer of the Grand Crusader", icone = "inv_hammer_06", emplacement = "Armes", source = "Grand Crusader Dathrohan (Stratholme)", rang = "BiS" },
                 { id = 276404, nom = "Masterwork Crimson Hammer", icone = "inv_hammer_02", emplacement = "Armes", source = "Crimson Hammersmith (Stratholme)", rang = "Très bon" },
                 { id = 22333, nom = "Hammer of Divine Might", icone = "inv_hammer_04", emplacement = "Armes", source = "Kormok (Scholomance)", rang = "Très bon" },
