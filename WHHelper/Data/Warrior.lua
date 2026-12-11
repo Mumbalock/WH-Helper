@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.WARRIOR = {
     token = "WARRIOR",
     nom = "Guerrier",
-    majLe = "2026-12-10 20:16",
+    majLe = "2026-12-11 21:29",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arms",
     ordreSpecs = {
@@ -703,7 +703,7 @@ ns.data.WARRIOR = {
             },
             stats = {
                 "Weapon Skill until 305",
-                "Hit Chance until 9%",
+                "Hit Chance until 8%",
                 "Expertise",
                 "Critical Strike Chance",
                 "Strength",
