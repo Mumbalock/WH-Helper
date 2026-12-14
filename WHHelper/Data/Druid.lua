@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.DRUID = {
     token = "DRUID",
     nom = "Druide",
-    majLe = "2026-12-13 19:55",
+    majLe = "2026-12-14 21:30",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "balance",
     ordreSpecs = {
@@ -1246,11 +1246,9 @@ ns.data.DRUID = {
                     final = {
                         { sort = 16814, nom = "Starlight Wrath", arbre = "Équilibre", rangMax = 5, points = 5 },
                         { sort = 1223081, nom = "Genesis", arbre = "Équilibre", rangMax = 5, points = 5 },
-                        { sort = 16845, nom = "Moonglow", arbre = "Équilibre", rangMax = 3, points = 2 },
                         { sort = 1223082, nom = "Nature's Majesty", arbre = "Équilibre", rangMax = 2, points = 2 },
-                        { sort = 16819, nom = "Nature's Reach", arbre = "Équilibre", rangMax = 2, points = 2 },
                         { sort = 1223083, nom = "Nature's Splendor", arbre = "Équilibre", rangMax = 1, points = 1 },
-                        { sort = 5570, nom = "Insect Swarm", arbre = "Équilibre", rangMax = 1, points = 1 },
+                        { sort = 17063, nom = "Nature's Focus", arbre = "Restauration", rangMax = 5, points = 5 },
                         { sort = 17003, nom = "Heart of the Wild", arbre = "Restauration", rangMax = 5, points = 5 },
                         { sort = 17069, nom = "Naturalist", arbre = "Restauration", rangMax = 5, points = 5 },
                         { sort = 17106, nom = "Reflection", arbre = "Restauration", rangMax = 3, points = 3 },
@@ -1264,7 +1262,7 @@ ns.data.DRUID = {
                         { sort = 408120, nom = "Wild Growth", arbre = "Restauration", rangMax = 1, points = 1 },
                     },
                     etapes = {},
-                    lien = "https://www.wowhead.com/forever/talent-calc/druid/vkndmh552022011--0553005103113051_t0",
+                    lien = "https://www.wowhead.com/forever/talent-calc/druid/vgakgd55002001--5553005103113051_t0",
                     nom = "Raid",
                 },
                 {
@@ -1547,12 +1545,12 @@ ns.data.DRUID = {
                 { id = 249441, nom = "Talons of Wrath", icone = "spell_nature_natureswrath", emplacement = "Idols", source = "{i:249493:Formula: Talons of Wrath}", rang = "Optional" },
             },
             stats = {
+                "Spirit",
                 "Spell Healing",
                 "Critical Strike Chance",
                 "Spell Haste",
-                "Spirit",
-                "Intellect",
                 "MP5",
+                "Intellect",
                 "Stamina",
             },
         },
