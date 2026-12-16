@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.MAGE = {
     token = "MAGE",
     nom = "Mage",
-    majLe = "2026-12-14 21:29",
+    majLe = "2026-12-16 01:04",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arcane",
     ordreSpecs = {
@@ -1093,7 +1093,7 @@ ns.data.MAGE = {
                 { id = 14152, nom = "Robe of the Archmage", icone = "inv_chest_cloth_38", emplacement = "Torse", source = "Tailoring - {i:14513:Pattern: Robe of the Archmage}", rang = "BiS" },
                 { id = 280057, nom = "Robes of Dark Summons", icone = "inv_chest_cloth_25", emplacement = "Torse", source = "Impaan the Imprisoner - Blackmaw Hold", rang = "Très bon" },
                 { id = 13314, nom = "Alanna's Embrace", icone = "inv_chest_cloth_12", emplacement = "Torse", source = "Ras Frostwhisper - Scholomance", rang = "Très bon" },
-                { id = 22069, nom = "Sorcerer's Robes", icone = "inv_chest_cloth_25", emplacement = "Torse", source = "Saving the Best for Last & Saving the Best for Last - T0.5 Quest Chain", rang = "Bon" },
+                { id = 226932, nom = "Sorcerer's Robes", icone = "inv_chest_cloth_25", emplacement = "Torse", source = "Saving the Best for Last & Saving the Best for Last - T0.5 Quest Chain", rang = "Bon" },
                 { id = 18385, nom = "Robe of Everlasting Night", icone = "inv_chest_cloth_51", emplacement = "Torse", source = "Immol'thar - Dire Maul", rang = "Bon" },
                 { id = 16688, nom = "Magister's Robes", icone = "inv_chest_cloth_25", emplacement = "Torse", source = "General Drakkisath - Blackrock Spire", rang = "Option" },
                 { id = 11924, nom = "Robes of the Royal Crown", icone = "inv_chest_cloth_16", emplacement = "Torse", source = "Emperor Dagran Thaurissan - Blackrock Depths", rang = "Option" },
