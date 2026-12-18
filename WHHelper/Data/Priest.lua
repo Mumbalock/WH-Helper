@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.PRIEST = {
     token = "PRIEST",
     nom = "Prêtre",
-    majLe = "2026-12-17 11:48",
+    majLe = "2026-12-18 11:22",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "discipline",
     ordreSpecs = {
@@ -910,6 +910,7 @@ ns.data.PRIEST = {
                 { id = 279484, nom = "Shawl of the Seventh Vision", icone = "inv_helmet_38", emplacement = "Tête", source = "Ancient of Decay\n(Hyjal Summit)", rang = "Très bon" },
                 { id = 278280, nom = "Tempestwing Circlet", icone = "inv_helmet_32", emplacement = "Tête", source = "Sylvestris Dusksong\n(Hyjal Summit)", rang = "Très bon" },
                 { id = 280924, nom = "Crown of Conviction", icone = "inv_helm_cloth_raidpriesthyjalc60_d_01", emplacement = "Tête", source = "{i:279032:Corrupted Helm of the Sentinel}\nOnyxia\n(Onyxia's Lair)", rang = "Très bon" },
+                { id = 22267, nom = "Spellweaver's Turban", icone = "inv_helmet_62", emplacement = "Tête", source = "General Drakkisath\n(Upper Black Rock Spire)", rang = "Bon" },
                 { id = 226957, nom = "Virtuous Cowl", icone = "inv_crown_01", emplacement = "Tête", source = "Tier 0.5 Quest", rang = "Bon" },
                 { id = 10250, nom = "Master's Hat", icone = "inv_helmet_51", emplacement = "Tête", source = "World Drop\n(Bind on Equip)", rang = "Bon" },
                 { id = 10504, nom = "Green Lens", icone = "inv_helmet_44", emplacement = "Tête", source = "{s:12622:Green Lens}\n(Engineering)", rang = "Bon" },
