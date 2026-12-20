@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.PRIEST = {
     token = "PRIEST",
     nom = "Prêtre",
-    majLe = "2026-12-19 10:54",
+    majLe = "2026-12-20 10:58",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "discipline",
     ordreSpecs = {
@@ -329,7 +329,7 @@ ns.data.PRIEST = {
                 { id = 13178, nom = "Rosewine Circle", icone = "inv_jewelry_ring_22", emplacement = "Anneaux", source = "Urok Doomhowl (Lower Blackrock Spire)", rang = "Bon" },
                 { id = 275740, nom = "Ring of Nature's Cycles", icone = "inv_jewelry_ring_11", emplacement = "Anneaux", source = "Work Well Done", rang = "Option" },
                 { id = 18469, nom = "Royal Seal of Eldre'Thalas", icone = "inv_jewelry_talisman_10", emplacement = "Bijoux", source = "Holy Bologna: What the Light Won't Tell You", rang = "BiS" },
-                { id = 272439, nom = "Serenity Field", icone = "inv_misc_enggizmos_36", emplacement = "Bijoux", source = "", rang = "BiS" },
+                { id = 272439, nom = "Serenity Field", icone = "inv_misc_enggizmos_36", emplacement = "Bijoux", source = "Pix Xizzix", rang = "BiS" },
                 { id = 11832, nom = "Burst of Knowledge", icone = "inv_jewelry_amulet_07", emplacement = "Bijoux", source = "Ambassador Flamelash", rang = "Option" },
                 { id = 11819, nom = "Second Wind", icone = "inv_jewelry_talisman_06", emplacement = "Bijoux", source = "Golem Lord Argelmach (Blackrock Depths)", rang = "Option" },
                 { id = 13360, nom = "Gift of the Elven Magi", icone = "inv_weapon_shortblade_15", emplacement = "1H Weapons", source = "Balnazzar (Stratholme - Live)", rang = "BiS" },
