@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.WARRIOR = {
     token = "WARRIOR",
     nom = "Guerrier",
-    majLe = "2026-12-22 12:00",
+    majLe = "2026-12-23 12:11",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arms",
     ordreSpecs = {
@@ -70,7 +70,7 @@ ns.data.WARRIOR = {
             talents = {
                 { sort = 12301, nom = "Improved Bloodrage", icone = "ability_racial_bloodrage", ligne = 0, col = 0, rangMax = 2, requiert = 0 },
                 { sort = 12298, nom = "Shield Specialization", icone = "inv_shield_06", ligne = 0, col = 1, rangMax = 5, requiert = 0 },
-                { sort = 12962, nom = "Iron Will", icone = "spell_magic_magearmor", ligne = 0, col = 2, rangMax = 5, requiert = 0 },
+                { sort = 12962, nom = "Iron Will", icone = "spell_magic_magearmor", ligne = 0, col = 2, rangMax = 3, requiert = 0 },
                 { sort = 12297, nom = "Anticipation", icone = "spell_nature_mirrorimage", ligne = 1, col = 0, rangMax = 5, requiert = 0 },
                 { sort = 12797, nom = "Improved Revenge", icone = "ability_warrior_revenge", ligne = 1, col = 2, rangMax = 3, requiert = 0 },
                 { sort = 12287, nom = "Improved Thunder Clap", icone = "ability_thunderclap", ligne = 1, col = 3, rangMax = 3, requiert = 0 },
@@ -1090,7 +1090,7 @@ ns.data.WARRIOR = {
                         { sort = 16487, nom = "Blood Craze", arbre = "Fureur", rangMax = 3, points = 3 },
                         { sort = 12317, nom = "Enrage", arbre = "Fureur", rangMax = 5, points = 5 },
                         { sort = 12298, nom = "Shield Specialization", arbre = "Protection", rangMax = 5, points = 5 },
-                        { sort = 12962, nom = "Iron Will", arbre = "Protection", rangMax = 5, points = 5 },
+                        { sort = 12962, nom = "Iron Will", arbre = "Protection", rangMax = 3, points = 3 },
                         { sort = 12797, nom = "Improved Revenge", arbre = "Protection", rangMax = 3, points = 3 },
                         { sort = 12975, nom = "Last Stand", arbre = "Protection", rangMax = 1, points = 1 },
                         { sort = 1310316, nom = "Master of Defense", arbre = "Protection", rangMax = 2, points = 2 },
@@ -1105,7 +1105,7 @@ ns.data.WARRIOR = {
                     etapes = {
                         { sort = 12320, nom = "Cruelty", arbre = "Fureur", points = 5 },
                         { sort = 12298, nom = "Shield Specialization", arbre = "Protection", points = 5 },
-                        { sort = 12962, nom = "Iron Will", arbre = "Protection", points = 5 },
+                        { sort = 12962, nom = "Iron Will", arbre = "Protection", points = 3 },
                         { sort = 12797, nom = "Improved Revenge", arbre = "Protection", points = 3 },
                         { sort = 12975, nom = "Last Stand", arbre = "Protection", points = 1 },
                         { sort = 1310316, nom = "Master of Defense", arbre = "Protection", points = 2 },

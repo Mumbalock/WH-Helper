@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.DRUID = {
     token = "DRUID",
     nom = "Druide",
-    majLe = "2026-12-22 12:03",
+    majLe = "2026-12-23 12:14",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "balance",
     ordreSpecs = {
@@ -1194,7 +1194,7 @@ ns.data.DRUID = {
                 { id = 11669, nom = "Naglering", icone = "inv_jewelry_ring_05", emplacement = "Anneaux", source = "Golem Lord ArgelmachBlackrock Depths", rang = "GreatAoE Tanking" },
                 { id = 13373, nom = "Band of Flesh", icone = "inv_misc_bone_04", emplacement = "Anneaux", source = "Ramstein the GorgerStratholme", rang = "Bon" },
                 { id = 278475, nom = "Gorget of Remorse", icone = "inv_jewelry_necklace_12", emplacement = "Cou", source = "Nythus the DreamboundHyjal Summit", rang = "BiS" },
-                { id = 278323, nom = "Great Bear's Mark", icone = "inv_jewelry_necklace_04", emplacement = "Cou", source = "Elder MinderelThe Barrow Deeps", rang = "BiS" },
+                { id = 278323, nom = "Great Bear's Mark", icone = "inv_jewelry_necklace_04", emplacement = "Cou", source = "Elder MinderelHyjal Summit", rang = "BiS" },
                 { id = 279498, nom = "Locket of Forbidden Love", icone = "inv_jewelry_necklace_05", emplacement = "Cou", source = "DarlissaThe Barrow Deeps", rang = "Bon" },
                 { id = 275736, nom = "Horn of Ve'han", icone = "inv_misc_horn_03", emplacement = "Cou", source = "Work Well Done", rang = "GoodHit" },
                 { id = 278538, nom = "Oath of Elune", icone = "inv_jewelry_necklace_11", emplacement = "Cou", source = "Anara ChillwindHyjal Summit", rang = "Bon" },
@@ -1531,7 +1531,6 @@ ns.data.DRUID = {
                 { id = 16694, nom = "Devout Skirt", icone = "inv_pants_08", emplacement = "Jambes", source = "Baron Rivendare (Stratholme Undead)", rang = "Bon" },
                 { id = 226787, nom = "Feralheart Pants", icone = "inv_pants_08", emplacement = "Jambes", source = "T0.5 Questline", rang = "Optional" },
                 { id = 11841, nom = "Senior Designer's Pantaloons", icone = "inv_pants_09", emplacement = "Jambes", source = "Fineous Darkvire (Blackrock Depths)", rang = "Optional" },
-                { id = 278970, nom = "Legwraps of Gathering Flame", icone = "inv_pants_11", emplacement = "Jambes", source = "Umbrinoth (The Barrow Deeps)", rang = "Optional" },
                 { id = 18386, nom = "Padre's Trousers", icone = "inv_pants_06", emplacement = "Jambes", source = "Illyanna Ravenoak (Dire Maul West)", rang = "Optional" },
                 { id = 18390, nom = "Tanglemoss Leggings", icone = "inv_pants_14", emplacement = "Jambes", source = "Tendris Warpwood (Dire Maul West)", rang = "Optional" },
                 { id = 278522, nom = "Footpads of the Sisterhood", icone = "inv_boots_08", emplacement = "Pieds", source = "Mave Whisperwind (Hyjal Summit)", rang = "BiS" },
