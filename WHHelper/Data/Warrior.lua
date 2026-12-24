@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.WARRIOR = {
     token = "WARRIOR",
     nom = "Guerrier",
-    majLe = "2026-12-23 12:11",
+    majLe = "2026-12-24 12:12",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arms",
     ordreSpecs = {
@@ -1232,7 +1232,7 @@ ns.data.WARRIOR = {
                 { id = 275736, nom = "Horn of Ve'han", icone = "inv_misc_horn_03", emplacement = "Cou", source = "Work Well Done", rang = "Option" },
                 { id = 17044, nom = "Will of the Martyr", icone = "inv_jewelry_talisman_07", emplacement = "Cou", source = "Aurius' Reckoning", rang = "Option" },
                 { id = 13091, nom = "Medallion of Grand Marshal Morris", icone = "inv_jewelry_talisman_08", emplacement = "Cou", source = "World BOE", rang = "Option" },
-                { id = 280212, nom = "Band of Fallen Ambition", icone = "inv_jewelry_ring_ahnqiraj_05", emplacement = "Anneaux", source = "The Barrow Deeps", rang = "BiS" },
+                { id = 280212, nom = "Band of Fallen Ambition", icone = "inv_jewelry_ring_ahnqiraj_05", emplacement = "Anneaux", source = "Hyjal Summit", rang = "BiS" },
                 { id = 278426, nom = "Gloomrunner's Ring", icone = "inv_jewelry_ring_08", emplacement = "Anneaux", source = "Old Gloomlurker - Hyjal Summit", rang = "BiS" },
                 { id = 275984, nom = "Warden's Signet of Vigilance", icone = "inv_jewelry_ring_10", emplacement = "Anneaux", source = "Exalted with The Watchers", rang = "BiS" },
                 { id = 278921, nom = "Ring of Violet Diamonds", icone = "inv_jewelry_ring_09", emplacement = "Anneaux", source = "Amethrax - The Barrow Deeps", rang = "BiS" },
