@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.HUNTER = {
     token = "HUNTER",
     nom = "Chasseur",
-    majLe = "2026-12-25 12:21",
+    majLe = "2026-12-26 11:51",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "beast_mastery",
     ordreSpecs = {
@@ -355,7 +355,7 @@ ns.data.HUNTER = {
                 { id = 12103, nom = "Star of Mystaria", icone = "inv_jewelry_talisman_08", emplacement = "Cou", source = "Drop", rang = "Option" },
                 { id = 278433, nom = "Loop of Lingering Echoes", icone = "inv_jewelry_ring_39", emplacement = "Anneaux", source = "Gharalis the Abyssal", rang = "BiS" },
                 { id = 280212, nom = "Band of Fallen Ambition", icone = "inv_jewelry_ring_ahnqiraj_05", emplacement = "Anneaux", source = "Valdrus Blackthorne (Hyjal Summit)", rang = "BiS" },
-                { id = 278945, nom = "The Uncertain Circle", icone = "inv_jewelry_ring_21", emplacement = "Anneaux", source = "Del'lynar's Effects", rang = "BiS (hit)" },
+                { id = 278945, nom = "The Uncertain Circle", icone = "inv_jewelry_ring_21", emplacement = "Anneaux", source = "Del'lynar's Effects", rang = "Great++" },
                 { id = 278426, nom = "Gloomrunner's Ring", icone = "inv_jewelry_ring_08", emplacement = "Anneaux", source = "Old Gloomlurker (Hyjal Summit)", rang = "Très bon" },
                 { id = 19325, nom = "Don Julio's Band", icone = "inv_jewelry_ring_35", emplacement = "Anneaux", source = "Stormpike Guard (Alliance) (Alterac Mountains): Requires Exalted, \nFrostwolf Clan (Horde) (Alterac Mountains): Requires Exalted,", rang = "Très bon" },
                 { id = 272408, nom = "Cutthroat's Signet", icone = "inv_jewelry_ring_01", emplacement = "Anneaux", source = "Pix Xizzix (Stranglethorn Vale):", rang = "Bon" },
