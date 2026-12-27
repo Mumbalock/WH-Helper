@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.PALADIN = {
     token = "PALADIN",
     nom = "Paladin",
-    majLe = "2026-12-26 11:50",
+    majLe = "2026-12-27 11:58",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "holy",
     ordreSpecs = {
@@ -337,9 +337,8 @@ ns.data.PALADIN = {
                 { id = 226982, nom = "Soulforge Fists", icone = "inv_gauntlets_19", emplacement = "Mains", source = "Tier 0.5", rang = "Bon" },
                 { id = 13244, nom = "Gilded Gauntlets", icone = "inv_gauntlets_29", emplacement = "Mains", source = "Mother Smolderweb (Blackrock Spire)", rang = "Option" },
                 { id = 13184, nom = "Fallbrush Handgrips", icone = "inv_gauntlets_13", emplacement = "Mains", source = "Crystal Fang (Blackrock Spire)", rang = "Option" },
-                { id = 278272, nom = "Belt of Restorative Gales", icone = "inv_belt_cloth_raidpriesthyjalc60_d_01", emplacement = "Taille", source = "Sylvestris Dusksong (Hyjal Summit)", rang = "BiS" },
-                { id = 278392, nom = "Grovemender's Cinch", icone = "inv_belt_23", emplacement = "Taille", source = "Mave Whisperwind (Hyjal Summit)", rang = "Très bon" },
-                { id = 278967, nom = "Kilt of Eternal Devotion", icone = "inv_pants_mail_08", emplacement = "Taille", source = "Darlissa (The Barrow Deeps)", rang = "Très bon" },
+                { id = 278392, nom = "Grovemender's Cinch", icone = "inv_belt_23", emplacement = "Taille", source = "Mave Whisperwind (Hyjal Summit)", rang = "BiS" },
+                { id = 278272, nom = "Belt of Restorative Gales", icone = "inv_belt_cloth_raidpriesthyjalc60_d_01", emplacement = "Taille", source = "Sylvestris Dusksong (Hyjal Summit)", rang = "Très bon" },
                 { id = 14553, nom = "Sash of Mercy", icone = "inv_belt_09", emplacement = "Taille", source = "Drop", rang = "Très bon" },
                 { id = 278295, nom = "Girdle of Soothing Winds", icone = "inv_belt_17", emplacement = "Taille", source = "Sylvestris Dusksong (Hyjal Summit)", rang = "Très bon" },
                 { id = 272405, nom = "Redeemer's Waistcord", icone = "inv_belt_11", emplacement = "Taille", source = "Pix Xizzix (Stranglethorn Vale):", rang = "Très bon" },
