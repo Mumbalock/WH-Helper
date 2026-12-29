@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.DRUID = {
     token = "DRUID",
     nom = "Druide",
-    majLe = "2026-12-28 13:53",
+    majLe = "2026-12-29 13:04",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "balance",
     ordreSpecs = {
@@ -1482,6 +1482,7 @@ ns.data.DRUID = {
                 { id = 19526, nom = "Battle Healer's Cloak", icone = "inv_misc_cape_18", emplacement = "Dos", source = "Illiyana Moonblaze\nKelm Hargunth", rang = "Optional" },
                 { id = 280974, nom = "Grovekeeper Chestguard", icone = "inv_robe_leather_raiddruidhyjalc60_d_01", emplacement = "Torse", source = "The Wild King (Hyjal Summit)", rang = "BiS" },
                 { id = 279024, nom = "Corrupted Chestguard of the Warden", icone = "inv_chest_chain_03", emplacement = "Torse", source = "The Wild King (Hyjal Summit)", rang = "BiS" },
+                { id = 278608, nom = "Demonhide Harness", icone = "inv_chest_leather_05", emplacement = "Torse", source = "Umbrinoth (The Barrow Deeps)", rang = "Très bon" },
                 { id = 278420, nom = "Robe of Unseen Whispers", icone = "inv_chest_cloth_39", emplacement = "Torse", source = "Old Gloomlurker (Hyjal Summit)", rang = "Très bon" },
                 { id = 278255, nom = "Echoesworn Brigandine", icone = "inv_chest_plate06", emplacement = "Torse", source = "Vaelorian (Hyjal Summit)", rang = "Très bon" },
                 { id = 12462, nom = "Embrace of the Wind Serpent", icone = "inv_chest_cloth_42", emplacement = "Torse", source = "Shade of Hakkar (The Temple of Atal'Hakkar)", rang = "Très bon" },
