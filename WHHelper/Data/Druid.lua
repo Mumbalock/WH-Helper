@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.DRUID = {
     token = "DRUID",
     nom = "Druide",
-    majLe = "2026-12-29 13:04",
+    majLe = "2026-12-31 13:00",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "balance",
     ordreSpecs = {
@@ -1579,7 +1579,6 @@ ns.data.DRUID = {
                 { id = 11819, nom = "Second Wind", icone = "inv_jewelry_talisman_06", emplacement = "Bijoux", source = "Golem Lord Argelmach (Blackrock Depths)", rang = "Optional - HP" },
                 { id = 1713, nom = "Ankh of Life", icone = "spell_holy_prayerofhealing02", emplacement = "Bijoux", source = "World Drop", rang = "Optional - HP" },
                 { id = 18637, nom = "Major Recombobulator", icone = "inv_misc_enggizmos_09", emplacement = "Bijoux", source = "{i:18655:Schematic: Major Recombobulator}", rang = "Optional - HP" },
-                { id = 20525, nom = "Earthen Sigil", icone = "spell_nature_nullward", emplacement = "Bijoux", source = "", rang = "Optional - MP5" },
                 { id = 278223, nom = "Fang of the Forlorn", icone = "inv_weapon_shortblade_54", emplacement = "1H Weapons", source = "Elder Minderel (Hyjal Summit)", rang = "BiS" },
                 { id = 278551, nom = "Matron's Call", icone = "inv_mace_08", emplacement = "1H Weapons", source = "Onyxia (Onyxia's Lair)", rang = "Très bon" },
                 { id = 272857, nom = "Premier Grand Marshal's Warhammer", icone = "inv_hammer_02", emplacement = "1H Weapons", source = "Rank 14 PvP Vendor", rang = "Très bon" },

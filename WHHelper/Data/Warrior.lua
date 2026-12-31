@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.WARRIOR = {
     token = "WARRIOR",
     nom = "Guerrier",
-    majLe = "2026-12-29 13:01",
+    majLe = "2026-12-31 12:57",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arms",
     ordreSpecs = {
@@ -750,7 +750,7 @@ ns.data.WARRIOR = {
                 { id = 19323, nom = "The Unstoppable Force", icone = "inv_hammer_13", emplacement = "2H Weapons", source = "Exalted with Alterac Valley Reputation", rang = "Très bon" },
                 { id = 13505, nom = "Runeblade of Baron Rivendare", icone = "inv_sword_17", emplacement = "2H Weapons", source = "Baron Rivendare", rang = "Très bon" },
                 { id = 18520, nom = "Barbarous Blade", icone = "inv_sword_11", emplacement = "2H Weapons", source = "King Gordok", rang = "Bon" },
-                { id = 18202, nom = "Eskhandar's Left Claw", icone = "inv_misc_monsterclaw_04", emplacement = "Offhands", source = "Bandalar, Summit Guardian (Hyjal Summit)", rang = "BiS" },
+                { id = 276786, nom = "Quel'Shalla, the Perfect Darkness", icone = "inv_sword_1h_raidbarrowc60_d_01", emplacement = "Offhands", source = "The Darkened Glaive (The Barrow Deeps)", rang = "BiS" },
                 { id = 18202, nom = "Eskhandar's Left Claw", icone = "inv_misc_monsterclaw_04", emplacement = "Offhands", source = "Bandalar, Summit Guardian (Hyjal Summit)", rang = "BiS" },
                 { id = 278224, nom = "Yjn'raathma, Sword of the Still Wind", icone = "inv_sword_1h_raidhyjalc60_d_01", emplacement = "Offhands", source = "Tracker Stillwind", rang = "Très bon" },
                 { id = 22384, nom = "Persuader", icone = "inv_hammer_08", emplacement = "Offhands", source = "{s:27830:Persuader}", rang = "Très bon" },

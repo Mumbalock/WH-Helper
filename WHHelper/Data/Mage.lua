@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.MAGE = {
     token = "MAGE",
     nom = "Mage",
-    majLe = "2026-12-29 13:03",
+    majLe = "2026-12-31 12:59",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "arcane",
     ordreSpecs = {
@@ -1200,6 +1200,7 @@ ns.data.MAGE = {
                 { id = 11924, nom = "Robes of the Royal Crown", icone = "inv_chest_cloth_16", emplacement = "Torse", source = "Emperor Dagran Thaurissan - Blackrock Depths", rang = "Option" },
                 { id = 14340, nom = "Freezing Lich Robes", icone = "inv_chest_cloth_46", emplacement = "Torse", source = "Ras Frostwhisper - Scholomance", rang = "Option" },
                 { id = 280208, nom = "Bracers of the Unmade King", icone = "inv_bracer_cloth_raidmagehyjalc60_d_01", emplacement = "Poignets", source = "The Wild King - Hyjal Summit", rang = "BiS" },
+                { id = 278928, nom = "Manaflow Bracers", icone = "inv_bracer_12", emplacement = "Poignets", source = "Well of Sorrow - The Barrow Deeps", rang = "Très bon" },
                 { id = 278210, nom = "Moonwake Bands", icone = "inv_bracer_07", emplacement = "Poignets", source = "Bandalar, Summit Guardian - Hyjal Summit", rang = "Très bon" },
                 { id = 226929, nom = "Sorcerer's Bindings", icone = "inv_jewelry_ring_23", emplacement = "Poignets", source = "An Earnest Proposition & An Earnest Proposition - T0.5 Quest Chain", rang = "Pre-BiS" },
                 { id = 19595, nom = "Dryad's Wrist Bindings", icone = "inv_bracer_13", emplacement = "Poignets", source = "Warsong Gulch Exalted Reputation", rang = "Très bon" },
