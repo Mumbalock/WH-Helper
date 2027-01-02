@@ -5,7 +5,7 @@ local _, ns = ...
 ns.data.DRUID = {
     token = "DRUID",
     nom = "Druide",
-    majLe = "2027-01-01 13:15",
+    majLe = "2027-01-02 12:09",
     source = "Wowhead – guides WoW Forever",
     defaultSpec = "balance",
     ordreSpecs = {
@@ -1591,9 +1591,9 @@ ns.data.DRUID = {
                 { id = 11923, nom = "The Hammer of Grace", icone = "inv_hammer_07", emplacement = "1H Weapons", source = "Chest of The Seven (Blackrock Depths)", rang = "Optional" },
                 { id = 278157, nom = "Premier Grand Marshal's Tome of Restoration", icone = "inv_misc_book_13", emplacement = "Offhands", source = "Rank 14 PvP Vendor", rang = "BiS" },
                 { id = 15805, nom = "Penelope's Rose", icone = "inv_misc_flower_04", emplacement = "Offhands", source = "Kirtonos the Herald (Scholomance)", rang = "Très bon" },
-                { id = 19312, nom = "Lei of the Lifegiver", icone = "inv_misc_flower_04", emplacement = "Offhands", source = "Thanthaldis Snowgleam / Jekyll Flandring", rang = "Très bon" },
                 { id = 17067, nom = "Ancient Cornerstone Grimoire", icone = "inv_misc_book_07", emplacement = "Offhands", source = "Onyxia (Onyxia's Lair)", rang = "Bon" },
                 { id = 11928, nom = "Thaurissan's Royal Scepter", icone = "inv_mace_13", emplacement = "Offhands", source = "Emperor Dagran Thaurissan (Blackrock Depths)", rang = "Bon" },
+                { id = 19312, nom = "Lei of the Lifegiver", icone = "inv_misc_flower_04", emplacement = "Offhands", source = "Thanthaldis Snowgleam / Jekyll Flandring", rang = "Bon" },
                 { id = 278405, nom = "Despair's End", icone = "spell_nature_crystalball", emplacement = "Offhands", source = "Nythus the Dreambound (Hyjal Summit)", rang = "Optional" },
                 { id = 22319, nom = "Tome of Divine Right", icone = "inv_misc_book_07", emplacement = "Offhands", source = "Mor Grayhoof (Blackrock Spire)", rang = "Optional" },
                 { id = 266153, nom = "Taldramir, the Whispering Wood", icone = "7957679", emplacement = "2H Weapons", source = "Legendary Questline (Hyjal Summit)", rang = "BiS" },
